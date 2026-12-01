@@ -1,6 +1,6 @@
 # 📊 ChurnLens – Customer Churn Analytics & Prediction
 
-An interactive machine learning dashboard built with **Python** and **Streamlit** to analyze customer churn patterns, visualize business insights, evaluate a Random Forest model, and predict churn probability for new customer profiles.
+An interactive machine learning dashboard built with **Python** and **Machine Learning** to analyze customer churn patterns, visualize business insights, evaluate a Random Forest model, and predict churn probability for new customer profiles.
 
 **Tech Stack:** Python · Pandas · NumPy · Scikit-learn · Plotly · Streamlit
 
