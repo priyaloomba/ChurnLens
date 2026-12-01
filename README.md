@@ -90,13 +90,12 @@ Synthetic but realistic telecom-style customer data with ~31.5% churn rate.
 
 ---
 
-## 🌐 Deploy on Streamlit Cloud
+## 🌐 Deploy 
 
 1. Push this repository to GitHub.
-2. Go to [share.streamlit.io](https://share.streamlit.io).
-3. Connect your GitHub account and select this repo.
-4. Set the main file path to `app.py`.
-5. Deploy!
+2. Connect your GitHub account and select this repo.
+3. Set the main file path to `app.py`.
+4. Deploy!
 
 Anyone can then open and use your live dashboard without installing Python.
 
@@ -116,7 +115,6 @@ Anyone can then open and use your live dashboard without installing Python.
 
 ## 🛠️ Built With
 
-- [Streamlit](https://streamlit.io/)
 - [Scikit-learn](https://scikit-learn.org/)
 - [Plotly](https://plotly.com/python/)
 - [Pandas](https://pandas.pydata.org/)
